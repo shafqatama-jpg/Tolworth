@@ -458,3 +458,9 @@ html,body{overflow-x:clip;max-width:100%}
 .x-car .x-ac-h,.x-car>p,.x-car ul{margin-left:24px;margin-right:24px}
 .x-car .x-ac-h{margin-top:20px}
 .x-car ul{margin-bottom:24px}
+
+/* v3.4: diagrams */
+.x-diag{margin:28px 0}
+.x-diag svg{display:block;width:100%;height:auto;border-radius:18px}
+.x-diag figcaption{margin-top:8px;font-size:.86rem;color:#6B7079}
+.prose .note{font-size:.88rem;color:#6B7079}

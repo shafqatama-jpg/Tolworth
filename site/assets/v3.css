@@ -410,3 +410,44 @@ html,body{overflow-x:clip;max-width:100%}
 .x-tc span{font-weight:700;color:var(--x-green);font-size:.9rem}
 @media(max-width:900px){.x-mapwrap,.x-same,.x-tcs{grid-template-columns:1fr;gap:28px}}
 @media(max-width:560px){.x-ticks{grid-template-columns:1fr}.x-tc{grid-template-columns:100px 1fr;gap:14px}.x-tc img{width:100px;height:130px}.x-answer{padding:18px 20px}.x-mapdot text{font-size:15px}.x-mapdot.c text{font-size:17px}}
+
+/* ===== v3.2: 7 days + every learner ===== */
+.x-week-wrap{overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:4px 20px 8px}
+.x-week-wrap::-webkit-scrollbar{display:none}
+.x-week{display:grid;grid-template-columns:repeat(7,minmax(104px,1fr));gap:10px;min-width:760px}
+.x-day{display:flex;flex-direction:column;gap:6px;padding:18px 14px;border-radius:18px;background:var(--x-card);border:1px solid var(--x-line);box-shadow:var(--x-sh1);text-align:center}
+.x-day b{font:800 1.25rem/1 XD,sans-serif;letter-spacing:-.02em;color:var(--x-ink)}
+.x-day span{font:600 .86rem/1.2 XS,sans-serif;color:var(--x-body)}
+.x-day i{align-self:center;margin-top:4px;padding:5px 9px;border-radius:999px;background:var(--x-gl);color:var(--x-green);font:700 .7rem/1 XS,sans-serif;font-style:normal;letter-spacing:.04em;text-transform:uppercase}
+.x-day.we{background:var(--x-night);border-color:var(--x-night)}
+.x-day.we b{color:#fff}.x-day.we span{color:rgba(255,255,255,.75)}
+.x-day.we i{background:var(--x-amber);color:var(--x-night)}
+.x-week-note{margin:16px 0 0;font:600 .95rem/1.5 XS,sans-serif;color:var(--x-body)}
+.x-steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.x-steps li{counter-increment:s;position:relative;padding:62px 20px 22px;border-radius:22px;background:var(--x-card);border:1px solid var(--x-line);box-shadow:var(--x-sh1);color:var(--x-body);font-size:.95rem;line-height:1.55}
+.x-steps li:before{content:counter(s);position:absolute;left:20px;top:18px;display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:var(--x-amber);color:var(--x-night);font:800 .95rem/1 XD,sans-serif}
+.x-steps b{display:block;margin-bottom:6px;font:700 1.08rem/1.25 XD,sans-serif;color:var(--x-ink)}
+.x-small{margin:18px 0 0;font-size:.86rem;line-height:1.5;color:var(--x-mute)}
+.x-small a{color:var(--x-green);font-weight:700}
+.x-gov .x-ac>p{margin-bottom:16px}
+.x-gtk{background:var(--x-gl);border-bottom:1px solid var(--x-line)}
+.x-gtk .x-wrap{display:flex;align-items:center;gap:12px;padding-top:14px;padding-bottom:14px}
+.x-gtk p{margin:0;font:500 .95rem/1.5 XS,sans-serif;color:var(--x-ink)}
+.x-gtk b{font-weight:700;color:var(--x-green)}
+.x-gtk a{color:var(--x-green);font-weight:700}
+.x-gtk:before{content:none}
+.x-band{padding:110px 0;background:var(--x-paper);font-family:XS,sans-serif}
+.x-band .x-shead{margin-bottom:36px}
+.x-wl{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;margin-top:40px;padding:34px;border-radius:28px;background:var(--x-night);color:#fff;box-shadow:var(--x-sh3)}
+.x-wl .x-eyebrow{color:var(--x-amber)}
+.x-wl h3{margin:0 0 10px;font:800 clamp(1.6rem,3vw,2.3rem)/1.02 XD,sans-serif;letter-spacing:-.03em;color:#fff}
+.x-wl h3 em{font-family:XI,serif;font-weight:400;font-style:italic;color:var(--x-amber)}
+.x-wl p{margin:0 0 20px;color:rgba(255,255,255,.78);line-height:1.6}
+.x-wl ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.x-wl li{padding:8px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.18);font:600 .86rem/1 XS,sans-serif;color:#fff}
+.x-checks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0 14px}
+.x-checks label{display:flex!important;align-items:center;gap:10px;margin:0!important;padding:12px 14px;border-radius:14px;border:1.5px solid var(--x-line);background:var(--x-card);font:600 .92rem/1.2 XS,sans-serif;cursor:pointer}
+.x-checks input{width:18px!important;height:18px;margin:0;accent-color:var(--x-green)}
+.x-help{margin:-6px 0 14px;font-size:.84rem;color:var(--x-mute)}
+@media(max-width:900px){.x-steps{grid-template-columns:1fr 1fr}.x-wl{grid-template-columns:1fr;padding:26px}}
+@media(max-width:560px){.x-steps{grid-template-columns:1fr}.x-band{padding:72px 0}.x-checks{grid-template-columns:1fr}.x-gtk p{font-size:.9rem}}

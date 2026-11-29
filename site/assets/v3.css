@@ -451,3 +451,10 @@ html,body{overflow-x:clip;max-width:100%}
 .x-help{margin:-6px 0 14px;font-size:.84rem;color:var(--x-mute)}
 @media(max-width:900px){.x-steps{grid-template-columns:1fr 1fr}.x-wl{grid-template-columns:1fr;padding:26px}}
 @media(max-width:560px){.x-steps{grid-template-columns:1fr}.x-band{padding:72px 0}.x-checks{grid-template-columns:1fr}.x-gtk p{font-size:.9rem}}
+
+/* v3.3: cars page */
+.x-car{padding:0;overflow:hidden}
+.x-car img{display:block;width:100%;height:200px;object-fit:cover}
+.x-car .x-ac-h,.x-car>p,.x-car ul{margin-left:24px;margin-right:24px}
+.x-car .x-ac-h{margin-top:20px}
+.x-car ul{margin-bottom:24px}
